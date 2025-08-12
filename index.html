@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>15 अगस्त - स्वतंत्रता दिवस की शुभकामनाएँ</title>
+    <!-- Font Awesome for WhatsApp Icon -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+    <!-- Google Fonts for better Hindi text -->
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        /* CSS for the final website design */
+        body {
+            margin: 0;
+            padding: 20px;
+            font-family: 'Noto+Sans+Devanagari', sans-serif;
+            background: linear-gradient(to top, #138808 33%, #FFFFFF 33%, #FFFFFF 66%, #FF9933 66%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            box-sizing: border-box;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(-20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .container {
+            background-color: rgba(255, 255, 255, 0.96);
+            padding: 25px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+            text-align: center;
+            max-width: 450px;
+            width: 100%;
+            border: 1px solid #ddd;
+            animation: fadeIn 1s ease-in-out;
+        }
+
+        h1 {
+            color: #0059b3;
+            font-weight: 700;
+            margin-bottom: 15px;
+        }
+
+        .independence-day-image {
+            width: 100%;
+            max-width: 300px;
+            height: auto;
+            border-radius: 15px;
+            margin-bottom: 20px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+
+        .shayari {
+            font-size: 1.1em;
+            color: #FF671F;
+            margin-bottom: 25px;
+            font-style: italic;
+            line-height: 1.6;
+        }
+
+        .input-group {
+            margin-bottom: 20px;
+        }
+
+        input[type="text"] {
+            width: calc(100% - 24px);
+            padding: 12px;
+            border: 2px solid #ccc;
+            border-radius: 10px;
+            font-size: 1em;
+            font-family: 'Noto Sans Devanagari', sans-serif;
+            transition: border-color 0.3s;
+        }
+
+        input[type="text"]:focus {
+            border-color: #138808;
+            outline: none;
+        }
+
+        .whatsapp-share-button {
+            background-color: #25D366;
+            color: white;
+            padding: 12px 25px;
+            border-radius: 10px;
+            text-decoration: none;
+            font-size: 1.2em;
+            font-weight: bold;
+            display: inline-flex;
+            align-items: center;
+            gap: 12px; /* Space between icon and text */
+            transition: transform 0.2s, background-color 0.3s;
+            border: none;
+            cursor: pointer;
+            width: 100%;
+            justify-content: center;
+            box-sizing: border-box;
+        }
+        
+        .whatsapp-share-button:hover {
+            transform: scale(1.05);
+            background-color: #1ebe58;
+        }
+
+        /* Ad placeholder styles */
+        .ad-placeholder {
+            width: 100%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin: 20px 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Ad Placeholder 1 (Top) - Your Ad Code is Here -->
+        <div class="ad-placeholder">
+            <script type="text/javascript">
+                atOptions = {
+                    'key' : '67cee8d235b725159e9a9b9418a3de98',
+                    'format' : 'iframe',
+                    'height' : 50,
+                    'width' : 320,
+                    'params' : {}
+                };
+            </script>
+            <script type="text/javascript" src="//www.highperformanceformat.com/67cee8d235b725159e9a9b9418a3de98/invoke.js"></script>
+        </div>
+
+        <h1>स्वतंत्रता दिवस की शुभकामनाएँ!</h1>
+        <img src="15 August 2025" alt="स्वतंत्रता दिवस" class="independence-day-image">
+
+        <p class="shayari">
+            "कुछ नशा तिरंगे की आन का है,
+            <br>
+            कुछ नशा मातृभूमि की शान का है,
+            <br>
+            हम लहराएंगे हर जगह ये तिरंगा,
+            <br>
+            नशा ये हिंदुस्तान की शान का है।"
+        </p>
+
+        <div class="input-group">
+            <input type="text" id="nameInput" placeholder="🇮🇳 अपना नाम यहाँ लिखें...">
+        </div>
+        
+        <!-- Direct WhatsApp Share Button -->
+        <button id="whatsappShareBtn" class="whatsapp-share-button">
+            <i class="fab fa-whatsapp"></i> WhatsApp पर भेजें
+        </button>
+
+        <!-- Ad Placeholder 2 (Bottom) - Your Ad Code is Here -->
+        <div class="ad-placeholder">
+            <script type="text/javascript">
+                atOptions = {
+                    'key' : '67cee8d235b725159e9a9b9418a3de98',
+                    'format' : 'iframe',
+                    'height' : 50,
+                    'width' : 320,
+                    'params' : {}
+                };
+            </script>
+            <script type="text/javascript" src="//www.highperformanceformat.com/67cee8d235b725159e9a9b9418a3de98/invoke.js"></script>
+        </div>
+    </div>
+
+    <script>
+        // JavaScript for direct WhatsApp sharing
+        const whatsappShareBtn = document.getElementById('whatsappShareBtn');
+        const nameInput = document.getElementById('nameInput');
+
+        whatsappShareBtn.addEventListener('click', () => {
+            const name = nameInput.value.trim();
+
+            if (name === '') {
+                alert('शेयर करने के लिए कृपया अपना नाम दर्ज करें।');
+                return; // Stop the function if name is empty
+            }
+
+            // The base URL of your website
+            const websiteUrl = window.location.href.split('?')[0];
+
+            // The message to be shared on WhatsApp
+            const shareMessage = `🇮🇳 *${name}* की ओर से आपको और आपके पूरे परिवार को स्वतंत्रता दिवस की हार्दिक शुभकामनाएँ! 🇮🇳\n\n🎉 जय हिंद, जय भारत! 🎉\n\nआप भी अपनी शुभकामनाएँ यहाँ से भेजें:\n${websiteUrl}`;
+
+            // Encode the message for the URL
+            const encodedMessage = encodeURIComponent(shareMessage);
+            
+            // Create the final WhatsApp URL
+            const whatsappUrl = `https://api.whatsapp.com/send?text=${encodedMessage}`;
+            
+            // Open the WhatsApp URL in a new tab
+            window.open(whatsappUrl, '_blank');
+        });
+    </script>
+</body>
+</html>
